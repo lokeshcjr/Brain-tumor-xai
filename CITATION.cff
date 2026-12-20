@@ -8,4 +8,4 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-20"
 repository-code: "https://github.com/lokeshcjr/brain-tumor-xai"
-# After the first release, Zenodo gives a DOI: add it here as  doi: 10.5281/zenodo.XXXXXXX
+# After the first release, Zenodo gives a DOI: add it here as DOI: 10.5281/zenodo.25448896
