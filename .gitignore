@@ -1,0 +1,13 @@
+# data and trained weights are NOT stored in git (see README: Data, Trained weights)
+data/
+runs/
+*.h5
+*.keras
+*.npz
+*.mat
+*.zip
+# logs and caches
+*.log
+nohup.out
+__pycache__/
+.ipynb_checkpoints/

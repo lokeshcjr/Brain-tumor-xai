@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Brain-tumour MRI explanation study: code (placeholder title)"
+authors:
+  - family-names: "[YOUR FAMILY NAME]"
+    given-names: "[YOUR GIVEN NAME]"
+    affiliation: "[YOUR AFFILIATION]"
+version: "1.0.0"
+date-released: "2026-12-XX"
+repository-code: "https://github.com/[YOUR-USERNAME]/brain-tumor-xai"
+# After the first release, Zenodo gives a DOI: add it here as  doi: 10.5281/zenodo.XXXXXXX
