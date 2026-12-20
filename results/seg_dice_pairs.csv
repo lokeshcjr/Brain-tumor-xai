@@ -1,0 +1,4 @@
+comparison,dice
+mt_gate - mt_aug,"-0.020 [-0.027, -0.014] p=<0.001"
+mt_camloss - mt_aug,"+0.004 [-0.001, +0.011] p=0.140"
+mt_aug - mt_noaug,"+0.017 [+0.008, +0.027] p=<0.001"

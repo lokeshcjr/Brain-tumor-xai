@@ -1,0 +1,9 @@
+comparison,correct
+mt_aug - cls_aug,"+0.006 [-0.006, +0.018] p=0.364"
+mt_noaug - cls_noaug,"-0.014 [-0.030, +0.001] p=0.076"
+cls_aug - cls_noaug,"-0.013 [-0.028, +0.000] p=0.052"
+mt_gate - mt_aug,"-0.006 [-0.021, +0.009] p=0.434"
+mt_camloss - mt_aug,"+0.002 [-0.006, +0.011] p=0.597"
+mt_gate - cls_aug,"-0.000 [-0.013, +0.014] p=0.967"
+mt_camloss - cls_aug,"+0.008 [-0.004, +0.021] p=0.191"
+mt_gate - mt_camloss,"-0.008 [-0.022, +0.006] p=0.236"
