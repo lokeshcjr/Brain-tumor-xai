@@ -149,5 +149,5 @@ Parts of the code and text were developed with the assistance of an AI model (Cl
 
 ## Citation
 
-See `CITATION.cff`. **\[Add the paper reference and the Zenodo DOI after publication.]**
+See `CITATION.cff`.  DOI: 10.5281/zenodo.25448896
 
