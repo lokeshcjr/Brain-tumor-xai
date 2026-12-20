@@ -3,7 +3,7 @@
 Code for a patient-wise study of **heatmap localization** in brain-tumour MRI classifiers on the public Figshare
 dataset of Cheng et al. (3,064 T1-weighted contrast-enhanced slices, 233 patients, three tumour types, expert tumour masks).
 
-> Working title and author details are placeholders: \\\*\\\*\\\[Chennampalli Lokesh], \\\[Rajiv Gandhi university of Knowledge technologies], \\\[programmingaspirantom@gmail.com]\\\*\\\*.
+> Working title and author details are placeholders: Chennampalli Lokesh , M.Tech (AIML), Rajiv Gandhi university of Knowledge technologies,programmingaspirantom@gmail.com .
 
 ## What this repository contains
 
@@ -149,5 +149,5 @@ Parts of the code and text were developed with the assistance of an AI model (Cl
 
 ## Citation
 
-See `CITATION.cff`. **\[Add the paper reference and the Zenodo DOI after publication.]**
+See `CITATION.cff`.
 
